@@ -36,10 +36,10 @@ Work is ongoing to translate and localise Optikey into as many languages as poss
 
 Symbols (CommuniKate boards) are available for the following languages: 
 
-* [English](https://github.com/OptiKey/OptiKey/blob/gh-pages/Symbols/pageset_en-GB.obz)
-* [Russian](https://github.com/OptiKey/OptiKey/blob/gh-pages/Symbols/pageset_ru-RU.obz)
-* [Serbian (Cyrillic)](https://github.com/OptiKey/OptiKey/blob/gh-pages/Symbols/pageset_sr-Cyrl-RS.obz)
-* [Spanish](https://github.com/OptiKey/OptiKey/blob/gh-pages/Symbols/pageset_es-ES.obz)
-* [Urdu](https://github.com/OptiKey/OptiKey/blob/gh-pages/Symbols/pageset_ur-PK.obz)
+* [English](https://github.com/OptiKey/OptiKey/raw/gh-pages/Symbols/pageset_en-GB.obz)
+* [Russian](https://github.com/OptiKey/OptiKey/raw/gh-pages/Symbols/pageset_ru-RU.obz)
+* [Serbian (Cyrillic)](https://github.com/OptiKey/OptiKey/raw/gh-pages/Symbols/pageset_sr-Cyrl-RS.obz)
+* [Spanish](https://github.com/OptiKey/OptiKey/raw/gh-pages/Symbols/pageset_es-ES.obz)
+* [Urdu](https://github.com/OptiKey/OptiKey/raw/gh-pages/Symbols/pageset_ur-PK.obz)
 
 **N.B. the translations may be incomplete or incorrect - please check before using**

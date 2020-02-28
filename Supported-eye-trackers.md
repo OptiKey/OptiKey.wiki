@@ -15,8 +15,7 @@ Optikey supports the following eye trackers...
 
 ³ The EyeTech TM5 is not currently supported, but instead it can be used to control the cursor position which can in turn can control Optikey, as shown in this video: https://www.youtube.com/watch?v=1M7FVBuMcec
 
-⁴ The myGaze Client application must be running for Optikey to be able to use these trackers. This is NOT required for The Grid and other software. If you do not have this application please email me and I can share the installer with you (it is too large to host on GitHub).
-
+⁴ The myGaze Client application must be running for Optikey to be able to use these trackers. This is NOT required for The Grid and other software. If you do not have this application please email me and I can share the installer with you (it is too large to host on GitHub). Alternatively you can use myGaze to emulate mouse control and configure OptiKey to listen to the mouse position.
 
 ***
 

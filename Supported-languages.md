@@ -34,11 +34,12 @@ Work is ongoing to translate and localise Optikey into as many languages as poss
 ***
 
 
-Translated symbols (CommuniKate boards) are available for the following languages: 
+Symbols (CommuniKate boards) are available for the following languages: 
 
 * [English](https://github.com/OptiKey/OptiKey/blob/gh-pages/Symbols/pageset_en-GB.obz)
 * [Russian](https://github.com/OptiKey/OptiKey/blob/gh-pages/Symbols/pageset_ru-RU.obz)
 * [Serbian (Cyrillic)](https://github.com/OptiKey/OptiKey/blob/gh-pages/Symbols/pageset_sr-Cyrl-RS.obz)
+* [Spanish](https://github.com/OptiKey/OptiKey/blob/gh-pages/Symbols/pageset_es-ES.obz)
 * [Urdu](https://github.com/OptiKey/OptiKey/blob/gh-pages/Symbols/pageset_ur-PK.obz)
 
-Powerpoint translations of CK20 files for other languages (bk, es, sk) are also available here: https://github.com/eQualityTime/CommuniKate/branches - these can be converted using this tool: http://www.theopenvoicefactory.org/upload_board.html N.B. the translations may be incomplete or incorrect - please check before using.
+**N.B. the translations may be incomplete or incorrect - please check before using**

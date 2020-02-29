@@ -16,7 +16,7 @@
 
 # About Dynamic Keyboards
 
-In addition to the many built-in keyboard layouts, OptiKey supports the ability to define your own keyboards. These keyboards are defined in an XML source file and support most, but not all, of the functionality available in the built-in keyboards.
+In addition to the many built-in keyboard layouts, OptiKey supports the ability to define your own keyboards. These keyboards are defined in an XML source file and offer unique features as well as support for most, but not all, of the functionality available in the built-in keyboards.
 
 The easiest way to get started is to modify one of the sample keyboard files found in your Optikey installation folder `Resources\DynamicKeyboards`. The full path may vary depending on your version of Windows and choices you made during installation, but will generally be something like `C:\Program Files (x86)\Optikey\Resources\DynamicKeyboards`. You can also view available keyboard files inside of the OptiKey repository: [Dynamic Keyboards on github](https://github.com/OptiKey/OptiKey/tree/master/src/JuliusSweetland.OptiKey.Core/Resources/DynamicKeyboards). 
 
@@ -45,66 +45,90 @@ _Please note that this is currently under development and may not reflect the co
 In this section we will explore the necessary components of the dynamic XML keyboard files so users can write and/or edit their own variations of the provided examples.
 
 ### Keyboard Header
-First, using the *Demo_Bottom* as our model, we have the following options in the preamble of the file:
+First, using the *Demo_Keyboard* as our model, we have the following options in the preamble of the file:
 ```
 <Keyboard>
-    <Name>Demo_Bottom</Name>
+    <Name>Demo_Keyboard</Name>
     <HideFromKeyboardMenu>False</HideFromKeyboardMenu>
-	<!--PersistNewState: if true this keyboard's state, size, and position settings will be saved as the default values and be applied to built in keyboards-->
-	<!--if not true this keyboard's settings will only persist until overwritten by another dynamic or built in keyboard-->
-	<PersistNewState></PersistNewState>  
-	<!--WindowState: Floating, Docked, Maximised - if not declared the previous value or saved default will be used-->
-	<WindowState>Floating</WindowState>
-	<!--DockSize: Full, Collapsed - if not declared the previous value or saved default will be used-->
-	<DockSize>Full</DockSize>
-	<!--Position: TopLeft, Top, TopRight, Left, Right, BottomLeft, Bottom, BottomRight - if not declared the previous value or saved default will be used-->
-	<Position>BottomLeft</Position> 
-	<!--Width and Height: -9999 to 9999. % implies percent of screen. if negative then use the sum of the value and the screen's dimension-->
-	<!--i.e. if a Width of -300 is sent and the screen is 1920 wide then the keyboard width will be set to 1620 by way of ((-300) + (1920) = (1620))-->
-	<Width>90%</Width>
-	<Height>40%</Height>  
-	<!--Horizontal and Vertical Offset: -9999 to 9999. % implies percent of screen. if negative then offset left or up-->
-	<HorizontalOffset></HorizontalOffset>
-	<VerticalOffset>-80</VerticalOffset>
-    <SymbolMargin>4</SymbolMargin>
+    <PersistNewState></PersistNewState>  
+    <WindowState>Floating</WindowState>
+    <DockSize>Full</DockSize>
+    <Position>BottomLeft</Position> 
+    <Width>90%</Width>
+    <Height>40%</Height>  
+    <HorizontalOffset></HorizontalOffset>
+    <VerticalOffset>-80</VerticalOffset>
+    <BackgroundColor>Transparent</BackgroundColor>
+    <BorderColor>Transparent</BorderColor>
     <BorderThickness>1,1,1,1</BorderThickness>
-	<!--Setting the keyboard background to transparent only impacts the spaces not occupied by a key-->
-	<BackgroundColor>Transparent</BackgroundColor>
-	<BorderColor>Transparent</BorderColor>
-	<!--Grid is required-->
+    <SymbolMargin>4</SymbolMargin>
     <Grid>
         <Rows>6</Rows>
         <Cols>12</Cols>
     </Grid>
-   <Content>
-   <!-- ... Individual Key Definitions Go Here ... -->
-   </Content>
+    <KeyGroup Name="DefaultGroup" LockOnTime="100" CompletionTime="900" RepeatRate="300" KeyDisabledOpacity=".5" />
+    <KeyGroup Name="SlowKeys" LockOnTime="100" CompletionTime="1500" RepeatRate="750" KeyDisabledOpacity=".5" />
+    <KeyGroup Name="FastKeys" LockOnTime="100" CompletionTime="400" RepeatDelay="800" RepeatRate="200" KeyDisabledOpacity=".5" />
+    <KeyGroup Name="GrayKeys" BackgroundColor="gray" KeyDisabledBackground="gray" KeyDownBackground="blue" />
+    <Content>
+    <!-- ... Individual Key Definitions Go Here ... -->
+    </Content>
 </Keyboard>
 ```
-* *HideFromKeyboardMenu*: controls whether or not this keyboard will be listed in the dynamic keyboard selection menu.  You may wish to set this equal to *False* for smaller utility-type keyboards.  
-* *PersistNewState*: True, False - If true this keyboard's state, size, and position settings will be saved as the default values and be applied to built in keyboards. If not true this keyboard's settings will only persist until overwritten by another dynamic or built in keyboard.
-* *WindowState*: Floating, Docked, Maximised - If not declared the previous value or saved default will be used
-* *DockSize*: Full, Collapsed - If not declared the previous value or saved default will be used. If window is floating this will be ignored.
-* *Position*: TopLeft, Top, TopRight, Left, Right, BottomLeft, Bottom, BottomRight - If not declared the previous value or saved default will be used.
-* *Width* and *Height*: -9999 to 9999 in pixels or include % to imply percent of screen. If negative then use the sum of the value and the screen's dimension - i.e. if a Width of -300 is sent and the screen is 1920 wide then the keyboard width will be set to 1620 by way of ((-300) + (1920) = (1620)).
-* *HorizontalOffset* and *VerticalOffset*: -9999 to 9999 in pixels or include % to imply percent of screen. If negative then offset left or up  
+* *HideFromKeyboardMenu* - controls whether or not this keyboard will be listed in the dynamic keyboard selection menu.  You may wish to set this equal to *False* for smaller utility-type keyboards.  
+* *PersistNewState* - (true or false) indiates whether the size and position of this keyboard will be saved
+* *WindowState* - (Floating, Docked, Maximised) if not declared the previous value or saved default will be used
+* *DockSize* - (Full or Collapsed) if not declared the previous value or saved default will be used
+* *Position* - (TopLeft, Top, TopRight, Left, Right, BottomLeft, Bottom, BottomRight) if not declared the previous value or saved default will be used
+* *Width and Height* - (-9999 to 9999) value is in pixels unless % is used in which case the value is a percent of screen. if negative then use the sum of the value and the screen's dimension
+	i.e. if a Width of -300 is sent and the screen is 1920 wide then the keyboard width will be set to 1620 by way of ((-300) + (1920) = (1620))
 
-> Note that the *Height* specifies the height of the keyboard as a function of your screen dimensions and resolution. Even when using an existing keyboard, you may need to adjust the *Height* value to find a size that works well for your screen. Similarly, if using a different screen resolution for any reason, *Height* may need to be manually adjusted.
+    > Note that the dimensions are specified as a function of your screen size and resolution. Even when using an existing keyboard, you may need to adjust the *Width*, *Height* and *offset* values to find a size that works well for your screen. Similarly, if using a different screen resolution for any reason, the values omay need to be manually adjusted.
+* *Horizontal and Vertical Offset* - (-9999 to 9999) value is in pixels unless % is used in which case the value is a percent of screen. if negative then offset left or up
+* *BackgroundColor* and *BorderColor* - for valid colors refer to https://docs.microsoft.com/en-us/dotnet/api/system.drawing.color
+* *KeyGroup* - a collection attributes that can contribute to the appearance and behavior of keys. Keys are not limited to any one group, rather they can belong to any combination of groups. KeyGroup may have the following optional attributes:
+    *  *BackgroundColor*
+    *  *KeyDisabledBackground*
+    *  *KeyDownBackground*
+    *  *ForegroundColor*
+    *  *KeyDisabledForeground*
+    *  *KeyDownForeground*
+    *  *Opacity* - a numeric value between 0 and 1 where 0 is transparent and 1 is fully opaque
+    *  *KeyDisabledOpacity*
+    *  *KeyDownOpacity*
+    *  *AutoScaleToOneKeyWidth* - only required to modify scaling behavior when key width is greater than 1. if not declared it will default to "true"
+    *  *AutoScaleToOneKeyHeight* - only required to modify scaling behavior when key height is greater than 1. if not declared it will default to "true"
+    *  *SharedSizeGroup* - only required to break out a key, or set of keys, to size separately, otherwise size grouping is determined automatically*
+    *  *UsePersianCompatibilityFont*
+    *  *UseUnicodeCompatibilityFont*
+    *  *UseUrduCompatibilityFont*
+    *  *LockOnTime* - milliseconds from when gaze is detected on key to the start of the progress animation
+    *  *CompletionTime* - milliseconds from the start of the progress animation to the key being triggered
+    *  *RepeatDelay* - milleseconds between the initial keystroke and a second consecutive keystroke of the same key
+    *  *RepeatRate* - milliseconds between additional consecutive keystrokes of the same key
+
+Example of Continuous Gaze on Key X: 
+```
+<KeyGroup Name="Example" LockOnTime="1" CompletionTime="3" RepeatDelay="5" RepeatRate="2" />
+L = LockOn
+C = Completion
+D = Repeat Delay
+R = Repeat Rate
+Time: -1  0  1  2  3  4  5  6  7  8  9 10 11 12 13 14 15
+Period: |L0-L1|C1-C2-C3|D1-D2-D3-D4-D5|R1-R2|R1-R2|R1-R2
+Output:               X              X     X     X     X
+```
+
 
 ### Keyboard Body
 *Content*: 
 
 There are four available content types: *DynamicKey*, *Scratchpad*, *SuggestionRow*, and *SuggestionCol*. The first type, *DynamicKey*, is host to a plethora of functionality to be explained in detail later, whereas the latter three are basic single purpose items. A scratchpad is the visual display of whatever string of text has been typed, and can interact with other keys to be copied, spoken, or sent to a plugin. A suggestion row or column is a collection of word predictions. Content items may have the following optional attributes:
-* Row - if not declared it will be set by the positioning algorithm
-* Col - if not declared it will be set by the positioning algorithm
-* Width - if not declared it will default to 1
-* Height - if not declared it will default to 1
-* BackgroundColor - for valid colors refer to https://docs.microsoft.com/en-us/dotnet/api/system.drawing.color
-* ForegroundColor
-* KeyDisabledBackground
-* KeyDownBackground
-* KeyDownOpacity - a numeric value between 0 and 1 where 0 is transparent and 1 is fully opaque
-* Opacity
+* *Row* - if not declared it will be set by the positioning algorithm
+* *Col* - if not declared it will be set by the positioning algorithm
+* *Width* - if not declared it will default to 1
+* *Height* - if not declared it will default to 1
+* Any of the attributes of a *KeyGroup* may be decared here, but not all are actually applied. If declared here they will act as override values for this item. 
 
 Example: 
 ```
@@ -117,35 +141,39 @@ Positioning Algorithm:
 3. If an item has a row or column defined jump forward to that row or column and mark any/all skipped spaces as empty
 
 ### *DynamicKey*
-*DynamicKey* may have the following optional attributes:
-* AutoScaleToOneKeyWidth - only required to modify scaling behavior when key width is greater than 1. if not declared it will default to "true"
-* AutoScaleToOneKeyHeight - only required to modify scaling behavior when key height is greater than 1. if not declared it will default to "true"
-* SharedSizeGroup - only required to break out a key, or set of keys, to size separately, otherwise size grouping is determined automatically
-* UsePersianCompatibilityFont
-* UseUnicodeCompatibilityFont
-* UseUrduCompatibilityFont
+*DynamicKey* may have any of  the following optional attributes:
+* *Row* - if not declared it will be set by the positioning algorithm
+* *Col* - if not declared it will be set by the positioning algorithm
+* *Width* - if not declared it will default to 1
+* *Height* - if not declared it will default to 1
+* Any of the attributes of a *KeyGroup* may be decared here and will act as override values for this key. 
 
 *DynamicKey* may have 0 or 1 occurrence of the following visual elements:
-* Label - this value becomes the text value on the created Key.
-* ShiftDownLabel - only required to display an alternate text value when the shift key is down
-* Symbol - this is the image on the key
+* *Label* - this value becomes the text value on the created Key.
+* *ShiftDownLabel* - only required to display an alternate text value when the shift key is down
+* *Symbol* - this is the image on the key
+
+*DynamicKey* may have 0, 1 or many occurrences of the *KeyGroup* element:
+* In a *DynamicKey* the *KeyGroup* element serves two independent purposes: first, it allows key attributes to be specified and shared, and second, it allows keys to be referenced by *KeyUp* commands. 
+    *   When declared in the heading the attributes affect the appearance and behavior of keys.
+    *   When only found within individual key definitions it only serves as a token to identify the key, or keys when used by more than one.
 
 *DynamicKey* may have 0, 1 or many occurrences of the following command elements:
-* Action - an action key
-* ChangeKeyboard - a built-in or dynamic keyboard
-* KeyDown - a character or action key to press and not release
-* KeyToggle - a character or action key change state
-* KeyUp - a character or action key to release
-* Loop - a wrapper used to enclose a set of commands which are to be performed repetitively
-* Text - a character or string of characters to type
-* Wait - time to wait in milliseconds before executing the next command
+* *Action* - an action key
+* *ChangeKeyboard* - a built-in or dynamic keyboard
+* *KeyDown* - a character or action key to press and not release
+* *KeyToggle* - a character or action key change state
+* *KeyUp* - a character, action key, or *KeyGroup* to release. Any down keys having a matching *KeyGroup* will be released
+* *Loop* - a wrapper used to enclose a set of commands which are to be performed repetitively
+* *Text* - a character or string of characters to type
+* *Wait* - time to wait in milliseconds before executing the next command
 
 *ChangeKeyboard* commands may have the following optional attribute:
-* BackReturnsHere - if "true" the back key on the destination keyboard will return here. default to "true"
+* *BackReturnsHere* - if "true" the back key on the destination keyboard will return here. Default to "true"
 
 *Loop* commands replicate *DynamicKey* functionality and may contain all the same command elements: _Action, ChangeKeyboard, KeyDown, KeyToggle, KeyUp, Loop, Text_ and _Wait_. In addition, the following rules apply to *Loop* commands:
-* Count - if an attribute value greater than 0 is not declared the key will remain down and the commands will loop perpetually until the key is triggered to stop
-* Wait - if the loop does not contain a wait element in its command list then a default delay will be applied to throttle the loop
+* *Count* - the number of executions with 1 being the default and 0 acting as as signal to lock down the key and loop perpetually until the key is triggerred to release
+* *Wait* - if a wait is not declared somewhere within the loop then a default delay will be applied to throttle the loop
 
 Example:
 ```
@@ -167,7 +195,7 @@ In place of a *Label*, you may instead specify a *Symbol* to be displayed on the
 <DynamicKey Row="4" Col="0">
      <Text>a</Text>
      <ShiftDownLabel>A</ShiftDownLabel>
-     <Label>a</Label>
+     <Label>a</Label>a
 </DynamicKey>
 <DynamicKey Row="6" Col="5" Width="2">
      <Symbol>SpaceIcon</Symbol>

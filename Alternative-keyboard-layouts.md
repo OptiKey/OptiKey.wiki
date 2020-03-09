@@ -25,3 +25,9 @@ Optikey supports picture boards in the form of CommuniKate boards. Full details 
 If more traditional keyboard layouts are unsuitable for you then you can use an alphabetical layout. This is enabled in the same way as the above layouts, by selecting "Use alphabetical keyboard layout".
 
 N.B. The above layouts are only available when the Keyboard language in English (UK, US, or Canadian).
+
+--
+
+**Dynamic keyboards**
+
+If these layouts do not suit you it is also possible to design your own custom keyboards called Dynamic Keyboards. [Click here](https://github.com/Optikey/Optikey/wiki/Creating-and-Using-Dynamic-Keyboards) for more information.

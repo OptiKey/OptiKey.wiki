@@ -13,6 +13,8 @@ Approved and recommended by [Fundacion de Neurociencias](http://fneurociencias.o
 Korean dictionary "Frequency of modern Korean usage" in 2005, by "National Institute of Korean Language":
 ![National Institute of Korean Language](https://raw.githubusercontent.com/Optikey/Optikey/gh-pages/images/NationalInstituteOfKoreanLanguage.jpg)
 
+Translation functionality [powered by Yandex.Translate](http://translate.yandex.com)
+
 [![Build status](https://dev.azure.com/optikey/optikey/_apis/build/status/Optikey.Optikey)](https://dev.azure.com/optikey/optikey/_build/latest?definitionId=-1)
 
 ***

@@ -4,7 +4,7 @@ If something else isn't working as you'd expect, you encounter a crash, a freeze
 
 1. Logs. Developers love logs. You'll need to turn on 'Debugging mode' first (in the 'Other'tab of the Management Console, which is accessed by pressing ALT + M with Optikey focussed). Turn that setting on then do whatever you did before to cause the unexpected problem, crash, or whatever it was, then close Optikey. The logs are stored in a special directory which is personal to you. On Windows this will be (open File Explorer and find this directory);
 
-**C:\Users\YOUR_USER_NAME\AppData\Roaming\JuliusSweetland\Logs**
+**C:\Users\YOUR_USER_NAME\AppData\Roaming\OptiKey\OptiKey\Logs**
 
 Grab the latest log file for the version of Optikey you are experiencing a problem with, e.g. OptiKeyChat.log (the modified date on the file will be the most recent) and attach it to an email to [crash@optikey.org](mailto:crash@optikey.org), but don't send it just yet! I also need...
 

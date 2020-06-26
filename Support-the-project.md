@@ -54,6 +54,7 @@ I would like to say a big thank you to my patrons:
 * Ömer Ney
 * Sam Snowball
 * Crazyb
+* William
 
 ---
 

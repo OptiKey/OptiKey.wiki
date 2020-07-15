@@ -261,9 +261,9 @@ These key commands allow pauses between other commands to slow down execution an
 ```
 
 
-## Key Down/Toggle/Up Commands
+## Key Down/Toggle/Up Commands 
 
-These key commands are intended for special use cases where there may be a desire to lock down a key. In the first example below, OptiKey would press and hold the "a" key for one-half second and then release it. In the second example OptiKey would press and hold the "a" key indefinitely until the user performs a secondary activation to manually toggle the key back to up.
+These key commands are intended for special use cases where there may be a desire to lock down a key. This is often important if you want to send key presses to a game, for instance. In the first example below, OptiKey would press and hold the "a" key for one-half second and then release it. In the second example OptiKey would press and hold the "a" key indefinitely until the user performs a secondary activation to manually toggle the key back to up.
 ```
 <DynamicKey Row="1" Col="12" Width="2" Height="2" BackgroundColor="blue" KeyDownBackground="gray" Opacity=".6" KeyDownOpacity=".9">
 	<Label>A burst</Label>
@@ -277,6 +277,12 @@ These key commands are intended for special use cases where there may be a desir
 	<KeyToggle>a</KeyToggle>
 </DynamicKey>
 ```
+
+### Special keys
+The key name for a KeyUp / KeyDown / KeyPress can be one of the following (interpreted in this order)
+1. A single character, such as `<KeyUp>a</KeyUp>`
+2. The name of a builtin FunctionKey with associated VirtualKeyCode from this list: [FunctionKeysExtensions.cs](https://github.com/OptiKey/OptiKey/blob/master/src/JuliusSweetland.OptiKey.Core/Extensions/FunctionKeysExtensions.cs) such as `<KeyUp>LeftShift</KeyUp>`
+3. The (case-insensitive) name of any key from [InputSimulator's VirtualKeyCodes](https://github.com/TChatzigiannakis/InputSimulatorPlus/blob/master/WindowsInput/Native/VirtualKeyCode.cs), for instance `<KeyUp>SNAPSHOT</KeyUp>` or `<KeyUp>Snapshot</KeyUp>`
 
 ## Loop Commands
 

@@ -8,7 +8,7 @@
   * [Action Commands](#action-commands)
   * [ChangeKeyboard Commands](#changekeyboard-commands)
   * [Wait Commands](#wait-commands)
-  * [Key Down/Toggle/Up Commands](#key-down-toggle-up-commands)
+  * [Key Down/Toggle/Up Commands](#key-downtoggleup-commands)
   * [Loop Commands](#loop-commands)
   * [Custom Key Styling](#custom-key-styling)
   * [Custom Key Sizing](#custom-key-sizing)

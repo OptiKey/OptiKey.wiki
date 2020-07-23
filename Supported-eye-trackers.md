@@ -2,12 +2,12 @@ Optikey supports the following eye trackers...
 
 **Low cost eye trackers:**
 
-* [**Tobii Eye Tracker 4C ¹**](https://tobiigaming.com/eye-tracker-4c/) - listed price (as at 17-Nov-2016) **€159**
-* [**Tobii EyeX ¹**](http://tobiigaming.com/product/tobii-eyex/) - listed price (as at 17-Nov-2016) **€109**
+* [**Tobii Eye Tracker 5 ¹**](https://gaming.tobii.com/product/eye-tracker-5/) - listed price (as at Jul-2020) **€229**
+* **Tobii Eye Tracker 4C ¹** Older tracker. May be available from reseller, or second hand.
+* **Tobii EyeX ¹** - Older tracker. May be available from reseller, or second hand.
 * [**Steelseries Sentry Eye Tracker (actually a re-branded Tobii EyeX) ¹**](https://steelseries.com/gaming-controllers/sentry-gaming-eye-tracker) - listed price (as at 17-Nov-2016) **$139.99**
 * [**Irisbond Duo**](https://www.irisbond.com/products/irisbond-duo-2) - listed price (as at 17-Dec-2018) **€1590**
 * [**myGaze ⁴**](http://www.mygaze.com/products/mygaze-n/) - listed price (as at 03-Nov-2016) **€499/$499** Older and newer versions both supported.
-
 
 ¹ All Tobii eye trackers must be used with the Tobii Eye Tracking Core Software (previously the Tobii EyeX Engine) available for download [here](https://tobiigaming.com/getstarted/)
 

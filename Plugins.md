@@ -55,7 +55,7 @@ Optikey comes with a few built-in plugins. They provide basic features that enab
 
 ## External Program Plugin
 
-This plugin will launch/call a windows application. It runs the command that you provide as a method argument as if we were typing it in a command prompt. Despite being simple this plugin is pretty useful if you want to start other applications directly from a key press, instead of having to use the *double click* mouse action. 
+This plugin will launch a windows application, or call a Windows command. It runs the command that you provide as a method argument as if we were typing it in a command prompt. Despite being simple this plugin is pretty useful if you want to start other applications directly from a key press, instead of having to use the *double click* mouse action. 
 
 Let's assume that you want to start *Skype* in order to chat with a friend. That would be look like this:
 
@@ -74,6 +74,25 @@ Let's assume that you want to start *Skype* in order to chat with a friend. That
 ```
 
 Adding this *DynamicKey* to a dynamic keyboard will run Skype when the user presses this key.
+
+If you want to add command-line arguments, you need a second `Argument` in your DynamicKey [supported from v3.0.6 onward]. For instance this key will launch Google Chrome and go straight to the BBC homepage. This is exactly equivalent to calling `C:\Program Files (x86)\Google\Chrome\Application\chrome.exe www.bbc.com` from the Windows Command Prompt. 
+```
+<DynamicKey>
+    <Label>BBC Website</Label>
+    <Plugin>
+        <Name>ExternalProgram</Name>
+        <Method>RUN</Method>
+        <Argument>
+            <Name>command</Name>
+            <Value>"C:\Program Files (x86)\Google\Chrome\Application\chrome.exe"</Value>
+        </Argument>
+        <Argument>
+            <Name>parameters</Name>
+            <Value>"www.bbc.com"</Value>
+        </Argument>
+    </Plugin>
+</DynamicKey>
+```
 
 You can find detailed description of the method and its arguments in the Optikey Plugin Management screen.
 

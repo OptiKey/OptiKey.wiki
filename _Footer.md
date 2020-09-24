@@ -1,6 +1,7 @@
 **If you find Optikey useful please consider sponsoring this project:** https://www.patreon.com/Optikey
 
-**BitCoin donations are also accepted at this wallet ID: 16F5ffPnjrr8bfaDatZTXXLahJGWM3CqGK*
+**BitCoin donations are also accepted at this wallet ID: 16F5ffPnjrr8bfaDatZTXXLahJGWM3CqGK**
+
 ![](https://github.com/OptiKey/OptiKey/blob/gh-pages/images/ReceiveBitcoin.png)
 
 ***

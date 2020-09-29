@@ -55,6 +55,7 @@ I would like to say a big thank you to my patrons:
 * Sam Snowball
 * Crazyb
 * William
+* Dan Ngo
 
 ---
 

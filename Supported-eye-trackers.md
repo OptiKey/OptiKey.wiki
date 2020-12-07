@@ -21,6 +21,7 @@ Optikey supports the following eye trackers...
 
 **Other eye trackers:**
 
+* [Tobii PCEye 5](https://www.tobiidynavox.com/en-gb/devices/eye-gaze-devices/pceye-5/)
 * [Alienware 17](http://www.tobii.com/group/news-media/press-releases/2016/9/alienware-creates-worlds-first-intelligent-notebook-with-tobii-eye-tracking/) - Includes an EyeX compatible eye tracker
 * [Tobii PCEyeMini](https://www.tobiidynavox.co.uk/devices/Eye-Gaze-Devices/PCEye-Mini-with-Windows-Control/) - listed price (as at 12-Sep-2016) £2,168.75
 * [Tobii REX ¹](http://www.tobii.com/en/eye-experience/buy/buy-rex/) - listed price (as at 15-Jul-2015) $795 / €595

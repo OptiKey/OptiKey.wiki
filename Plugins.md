@@ -189,7 +189,7 @@ Now, it is just a matter of coding your method. Make it public, with no return v
 
 <img src="https://github.com/Optikey/Optikey/blob/gh-pages/images/Plugins_Coding_Class_Coding.png" />
 
-Least but not last, we have to tell Optikey that this is a plugin, which methods it export, its arguments, etc. To do so, we must create a *metadata XML file* that will tell everything Optikey needs to know. If you want to publish a plugin to the community, I strongly advise you to write a detailed documentation, with samples. Remember that anyone can use this anywere in the world. Create a *Resources* folder and create a file named *metadata.xml*:
+Least but not last, we have to tell Optikey that this is a plugin, which methods it export, its arguments, etc. To do so, we must create a *metadata XML file* that will tell everything Optikey needs to know. If you want to publish a plugin to the community, I strongly advise you to write a detailed documentation, with samples. Remember that anyone can use this anywhere in the world. Create a *Resources* folder and create a file named *metadata.xml*:
 
 <img src="https://github.com/Optikey/Optikey/blob/gh-pages/images/Plugins_Coding_Metadata_Create.png" />
 

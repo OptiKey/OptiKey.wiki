@@ -2,7 +2,7 @@ Look to scroll is an alternative method of scrolling provided by Optikey in whic
 
 ## Quick start
 
-Either expand the Mouse keyboard to access the Look To Scroll key, or...
+The Look To Scroll key is available from the expanded Mouse keyboard. It is also available on the collapsed Mouse keyboard if Look To Scroll is set as the default scrolling method (which it is if you install any version from v3.2.1 as a clean install). The scrolling method default is changed like this:
 
 1. Head to the [Extra Features](https://github.com/Optikey/Optikey/wiki/Other-settings) tab of the Management Console.
 
@@ -12,17 +12,19 @@ Either expand the Mouse keyboard to access the Look To Scroll key, or...
 
 3. Click OK at the bottom of the Management Console and OK again on the dialog that appears to restart Optikey.
 
-4. Once Optikey restarts, navigate to the [Mouse](https://github.com/Optikey/Optikey/wiki/Simulate-a-mouse) keyboard.
+To use Look To Scroll:
 
-5. Press the "Look to Scroll" key (#1 in the screenshot below).
+1. Navigate to the [Mouse](https://github.com/Optikey/Optikey/wiki/Simulate-a-mouse) keyboard.
+
+2. Press the "Look to Scroll" key (#1 in the screenshot below).
 
     ![Screenshot of the Mouse keyboard with look to scroll keys](https://github.com/optikey/Optikey/raw/gh-pages/images/LookToScrollKeys.png)
 
-6. Similar to how you would place the cursor using the other "Do at point..." keys on the Mouse keyboard, direct your gaze to a point in some window you would like to scroll and hold it there for a few moments to select it.
+3. Similar to how you would place the cursor using the other "Do at point..." keys on the Mouse keyboard, direct your gaze to a point in some window you would like to scroll and hold it there for a few moments to select it.
 
-7. Congratulations, you're now looking to scroll! Try looking at different parts of the screen and see how the scroll direction and speed changes.
+4. Congratulations, you're now looking to scroll! Try looking at different parts of the screen and see how the scroll direction and speed changes.
 
-8. Press the "Look to Scroll" key again to stop scrolling.
+5. Press the "Look to Scroll" key again to stop scrolling.
 
 ## The scroll bounds and the deadzone
 

@@ -1,12 +1,14 @@
-Look to scroll is an alternative method of scrolling provided by Optikey in which scrolling occurs continuously and where you control the direction and speed by looking at different parts of the screen. When enabled, it replaces the standard scrolling keys on the Mouse and Web Browsing keyboard with its own.
+Look to scroll is an alternative method of scrolling provided by Optikey in which scrolling occurs continuously and where you control the direction and speed by looking at different parts of the screen. From the expanded Mouse keyboard it can be used alongside the standard Scroll Up/Down keys to provide an alternative method of scrolling.
 
 ## Quick start
 
-1. Head to the [Other](https://github.com/Optikey/Optikey/wiki/Other-settings) tab of the Management Console.
+Either expand the Mouse keyboard to access the Look To Scroll key, or...
 
-2. Check the box to enable look to scroll. (This will display some [additional settings](#additional-settings) below. Ignore them for now.)
+1. Head to the [Extra Features](https://github.com/Optikey/Optikey/wiki/Other-settings) tab of the Management Console.
+
+2. Check the box to default to the look to scroll method:
     
-    ![Screenshot of the Management Console's Other tab](https://github.com/optikey/Optikey/raw/gh-pages/images/EnableLookToScroll.png)
+    ![Screenshot of Extra Features tab showing how to default Look To Scroll setting](https://user-images.githubusercontent.com/4722561/158034558-9b78d48f-ff53-4af6-b7a3-66e7f72bd36a.png)
 
 3. Click OK at the bottom of the Management Console and OK again on the dialog that appears to restart Optikey.
 

@@ -18,7 +18,7 @@ Optikey is available for Windows (see the [Requirements](https://github.com/Juli
 
 1. You will need a computer/laptop/tablet that meets the minimum requirements of your chosen eye tracker. Very broadly speaking you will need at least an Intel i5 processor, at least one USB 3.0 port (USB 2.0 will not work with most tracking devices, although I think you may be able to use the Tobii REX over USB 2.0) and a screen size large enough to be used comfortably (13-15" minimum) and no more than 24" (although it may be possible to use a larger screen if Windows is limited to only cover 24", e.g. when using Parallels to run Windows on a Mac).
 
-2. Purchase one of the low cost eye tracking devices. I would recommend the [Tobii EyeX tracker](http://www.tobii.com/en/eye-experience/buy/) or [Eye Tribe tracker](https://theeyetribe.com/products/), but the full list of supported eye tracking devices can be found [here](https://github.com/JuliusSweetland/OptiKey/wiki/Supported-eye-trackers).
+2. Purchase one of the low cost [eye tracking devices supported by Optikey](https://github.com/JuliusSweetland/OptiKey/wiki/Supported-eye-trackers).
 
 3. [Follow the steps on the 'Using eye trackers' page](https://github.com/JuliusSweetland/OptiKey/wiki/Using-eye-trackers) which guide you through the process of setting up your tracker to work with Optikey.
 

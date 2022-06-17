@@ -1,4 +1,4 @@
-**If you find Optikey useful please consider sponsoring this project:** https://www.patreon.com/Optikey or https://github.com/sponsors/JuliusSweetland
+**If you find Optikey useful please consider sponsoring this project:** https://www.patreon.com/Optikey 
 
 ***
 

@@ -4,7 +4,7 @@ Optikey can be controlled with a mouse, but really comes into its own when contr
 
 1. Connect your tracker and start the tracker's application(s) as required (e.g. for TheEyeTribe you would start the client and server applications). 
 
-2. Complete any initial setup to get the tracker up and running. Usually this involves getting yourself/your tracker/your screen in the correct position and competing a calibration. Some trackers (such as the Tobii EyeX) store user profiles so you do not need to complete a calibration every time.
+2. Complete any initial setup to get the tracker up and running. Usually this involves getting yourself/your tracker/your screen in the correct position and competing a calibration. Some trackers store user profiles so you do not need to complete a calibration every time.
 
 3. Once it's tracking your eyes reliably start Optikey.
 

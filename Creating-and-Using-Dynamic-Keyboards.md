@@ -335,22 +335,51 @@ For valid colors refer to https://docs.microsoft.com/en-us/dotnet/api/system.dra
 
 ## Custom Key Sizing
 
-Optikey attempts to automatically size and render the font and symbols of all keys in multiple ways:
+### Default Optikey behaviour 
 
-1. All keys with symbols are sized together (meaning the symbols across all keys are roughly the same size). 
+Optikey attempts to automatically size and render the font and symbols of all keys by organising the keys in "groups" which are scaled the same amount. Optikey groups keys in the following ways:
 
-2. All keys with a single letter/character on them (e.g. "F"). 
+1. All keys with symbols (so that the symbols across all keys are roughly the same size). 
+
+2. All keys with a single letter/character on them (e.g. "F") 
 
 3. All keys with a short string of characters on them (e.g. "ALT"). 
 
 4. All keys with a long string of text (e.g. "Some long text").
 
-5. If the default groups are insufficient, you can define separate size groups on keys by specifying the *SharedSizeGroup* property explicitly. With this property you can group keys that you want sized together by using the same SharedSizeGroup on multiple keys.
+Some built-in keyboards also use other predefined "shared size groups" to manually group keys together. 
 
-6. By default, the text and symbols of all keys are scaled to the key width and height of the smallest key on the keyboard so that the text and symbols sizes match. This may not be appropriate, for example, if you have a wide key with long text that is being rendered too small. You can disable this behavior by setting two other properties:
-*AutoScaleToOneKeyWidth* to false
-*AutoScaleToOneKeyHeight* to false
+Once keys have been assigned a group, the text and symbols of all keys in this group are scaled to fit the width and height of the smallest key in this group. 
 
+### Overriding key sizing in dynamic keyboards
+
+If the default sizing isn't to your liking, you can define separate size groups on keys by specifying the `SharedSizeGroup` attribute explicitly on each key. With this property you can group keys that you want sized together by using the same `SharedSizeGroup` on multiple keys. The value of the `SharedSizeGroup` attribute is any string of your choice, for instance:
+```
+<DynamicKey SharedSizeGroup="MyNewSizeGroup">
+     <Symbol>BackIcon</Symbol>      
+     <Action>BackFromKeyboard</Action>
+</DynamicKey>
+```
+
+You may find that the scaling of text and symbols is still too small, for example if you have a wide key with long text. In this case you can disable the keygroup scaling by setting two other properties (XML attributes): `AutoScaleToOneKeyWidth` and `AutoScaleToOneKeyHeight`. For example:
+```
+<DynamicKey AutoScaleToOneKeyWidth="false" AutoScaleToOneKeyWidth="false">
+     <Symbol>BackIcon</Symbol>      
+     <Action>BackFromKeyboard</Action>
+</DynamicKey>
+```
+
+⚠️ Note that if your key is part of a `KeyGroup` in the Dynamic keyboard, then this will override the `AutoScaleToOneKey[Width/Height]` attributes. In this case, you need to turn off the behaviour in both the key group *and* the individual keys, for example:
+```
+<KeyGroup Name="NavKeys" BackgroundColor="#907090" AutoScaleToOneKeyWidth="false" AutoScaleToOneKeyWidth="false"/>    
+<Content>    
+    <DynamicKey AutoScaleToOneKeyWidth="false" AutoScaleToOneKeyWidth="false">
+        <KeyGroup>NavKeys</KeyGroup>
+        <Symbol>BackIcon</Symbol>      
+        <Action>BackFromKeyboard</Action>
+    </DynamicKey>
+</Content>
+```
 
 ## Key Text Fonts
 

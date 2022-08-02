@@ -7,7 +7,7 @@ An X-keys switch interface is a USB device that pretends to be another USB devic
 To use a switch as a selection method in OptiKey, you would usually tell the switch interface to pretend to be a keyboard and follow instructions for [changing the selection method](https://github.com/Optikey/Optikey/wiki/Change-selection-method).
 
 
-Sometimes you might want to tell the switch interface to pretend to be a joystick.  See [the main wiki article on game controller / joystick input](JoystickGamepad.md) for more details on why you might want to do this and how to configure OptiKey.
+Sometimes you might want to tell the switch interface to pretend to be a joystick.  See [the main wiki article on game controller / joystick input](JoystickGamepad) for more details on why you might want to do this and how to configure OptiKey.
 
 The rest of this page describes how to actually program the X-keys switch interface to pretend to be a joystick.
 
@@ -77,7 +77,7 @@ Finally, we need to change the PID so Windows will recognize the device as a joy
 ![alt text](images/MWPIDChanger.png "Screenshot of MacroWorks with Tools menu open and Endpoints/PID changer highlighted")
 
 2. From the drop down menu, select 1223 | Joystick | Mouse | Multimedia.  (For the 12 switch interface, select 1194 | Joystick | Mouse | Multimedia.) Click OK.  
-3. You should see messages from MacroWorks and Windows showing the one device was unplugged and a new one was plugged in. You should now be ready to use the `TestControllers.exe` tool and proceed with OptiKey configuration as described [here](JoystickGamepad.md).
+3. You should see messages from MacroWorks and Windows showing the one device was unplugged and a new one was plugged in. You should now be ready to use the `TestControllers.exe` tool and proceed with OptiKey configuration as described [here](JoystickGamepad).
 
 # Other hints and resources
 

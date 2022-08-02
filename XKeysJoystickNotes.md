@@ -1,4 +1,4 @@
-![alt text](images/StartGameControllersSetup.png "Screenshot of start menu search for Set up USB game controller")This page explains how to program X-keys switch interfaces to send joystick input for use as a selection mechanism in OptiKey.
+This page explains how to program X-keys switch interfaces to send joystick input for use as a selection mechanism in OptiKey.
 
 # Background 
 

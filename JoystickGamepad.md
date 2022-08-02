@@ -13,7 +13,7 @@ Using a joystick/gamepad button as an input circumvents all of these problems fo
 
 ## What hardware will work?
 
-Essentially any USB device that presents itself as a game controller or gaming joystick should work. The Xbox adaptive controller has been tested and works successfully. Switch interfaces that can send joystick/gamepad input will also work. X-keys switch interfaces have been used successfully, but they are tricky to program; see notes on [this page](XKeysJoystickNotes.md).
+Essentially any USB device that presents itself as a game controller or gaming joystick should work. The Xbox adaptive controller has been tested and works successfully. Switch interfaces that can send joystick/gamepad input will also work. X-keys switch interfaces have been used successfully, but they are tricky to program; see notes on [this page](XKeysJoystickNotes).
 
 ## Using TestControllers.exe
 

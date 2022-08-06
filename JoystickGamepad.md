@@ -17,13 +17,13 @@ Essentially any USB device that presents itself as a game controller or gaming j
 
 ## Using TestControllers.exe
 
-There are two distinct protocols that game controllers can use to communicate with the computer: DirectInput and XInput.  Both work with OptiKey, but you need to know which one your controller is using. You also need to know the name of the button you are pressing. TestControllers.exe can provide both pieces of information.
+There are two distinct protocols that game controllers can use to communicate with the computer: DirectInput and XInput.  Both work with OptiKey, but you need to know which one your controller is using. You also need to know the name of the button you are pressing. `TestControllers.exe` can provide both pieces of information.
 
-To run TestControllers.exe, navigate to where OptiKey is installed. With OptiKey Pro on Windows 10, this is `C:\Program Files (x86)\Optikey Pro`, but it may be different if you are using a different version of OptiKey or of Windows.
+To run `TestControllers.exe`, navigate to where OptiKey is installed. With OptiKey Pro on Windows 10, this is `C:\Program Files (x86)\Optikey Pro`, but it may be different if you are using a different version of OptiKey or of Windows.
 
-Then double-click on the file TestControllers.exe.  This will open a console window similar to the one shown below. 
+Then double-click on the file `TestControllers.exe`.  This will open a console window similar to the one shown below. 
 
-![alt text](images/TestControllersOutput.png "Console window showing the results of running TestControllers.exe.  The results show that a DirectInput controller is attached and buttons 1, 2, and 3 have been pressed and then released.")
+![alt text](images/TestControllersOutput.png "Console window showing the results of running `TestControllers.exe`.  The results show that a DirectInput controller is attached and buttons 1, 2, and 3 have been pressed and then released.")
 
 This example shows that a DirectInput controller called fc13e240 is connected.  Buttons 1, 2, and 3 have been pushed and released in sequence.
 
@@ -33,7 +33,7 @@ If your controller shows up as both DirectInput and XInput, it is recommended to
 
 ## The Windows game controller properties 
 
-If your controller is not showing up in TestControllers.exe, or if you're having other issues with your controller, you can also use the Windows game controller properties window to help debug the problem.  
+If your controller is not showing up in `TestControllers.exe`, or if you're having other issues with your controller, you can also use the Windows game controller properties window to help debug the problem.  
 
 From the Start Menu, search for `Set up USB game controllers` and open the app.
 
@@ -60,7 +60,7 @@ With OptiKey running, open the Management Console by pressing Alt + M or right-c
 
 ## Picking the selection source
 
-If your game controller uses XInput (according to the test you did with TestControllers.exe), select "Gamepad button (XInput)" for Key selection source.  If your controller uses DirectInput, instead select "Gamepad button (DirectInput)."  
+If your game controller uses XInput (according to the test you did with `TestControllers.exe`), select "Gamepad button (XInput)" for Key selection source.  If your controller uses DirectInput, instead select "Gamepad button (DirectInput)."  
 
 See the red box labeled "1" in the above screenshot.
 
@@ -68,13 +68,13 @@ See the red box labeled "1" in the above screenshot.
 
 For "Key selection gamepad controller," most users can select "All XInput controllers" or "All DirectInput controllers."  This setting will take input from any connected controller.  If you're just using one controller with your computer, the all controllers setting is recommended.  
 
-If you're using multiple controllers with your computer and want only one of them to activate OptiKey, select the specific controller you're using.  Consult the output of TestControllers.exe if you need help finding the name of your controller.
+If you're using multiple controllers with your computer and want only one of them to activate OptiKey, select the specific controller you're using.  Consult the output of `TestControllers.exe` if you need help finding the name of your controller.
 
 Refer to the orange box labeled "2" in the above screenshot.
 
 ## Selecting the gamepad button
 
-For "Key selection gamepad button," pick the controller button you want to use.  Consult the output of TestControllers.exe to find the button name or number.
+For "Key selection gamepad button," pick the controller button you want to use.  Consult the output of `TestControllers.exe` to find the button name or number.
 
 Refer to the green box labeled "3" in the screenshot above.
 

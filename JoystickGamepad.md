@@ -9,11 +9,47 @@ For some target applications, such as terminal emulators (e.g. MobaXTerm, Git Ba
 
 Using a joystick/gamepad button as an input circumvents all of these problems for the majority of applications. Unless you are trying to play a game, the gamepad buttons don't do anything, and therefore we can use them as a selection source in OptiKey without unintended side effects.
 
-# Setting up hardware
+# Setting up Optikey with your hardware
 
 ## What hardware will work?
 
 Essentially any USB device that presents itself as a game controller or gaming joystick should work. The Xbox adaptive controller has been tested and works successfully. Switch interfaces that can send joystick/gamepad input will also work. X-keys switch interfaces have been used successfully, but they are tricky to program; see notes on [this page](XKeysJoystickNotes).
+
+## Navigating to the Management Console
+
+With OptiKey running, open the Management Console by pressing Alt + M or right-clicking on OptiKey and selecting "Management Console." Navigate to the "Pointing & Selecting" tab. Scroll down to the section labeled "Selection."
+
+![alt text](images/MCGamepadSelection.png "Screenshot of OptiKey Management Console showing the Pointing & Selecting Tab scrolled to the Selection section.  The options for Key selection source, Key selection gamepad controller, and Key selection gamepad button are highlighted." )
+
+## Picking the selection source
+
+If your game controller uses XInput (according to the test you did with `TestControllers.exe`), select "Gamepad button (XInput)" for Key selection source.  If your controller uses DirectInput, instead select "Gamepad button (DirectInput)."  
+
+See the red box labeled "1" in the above screenshot.
+
+## Selecting the gamepad controller
+
+For "Key selection gamepad controller," most users can select "All XInput controllers" or "All DirectInput controllers."  This setting will take input from any connected controller.  If you're just using one controller with your computer, the all controllers setting is recommended.  
+
+If you're using multiple controllers with your computer and want only one of them to activate OptiKey, select the specific controller you're using.  Consult the output of `TestControllers.exe` if you need help finding the name of your controller.
+
+Refer to the orange box labeled "2" in the above screenshot.
+
+## Selecting the gamepad button
+
+For "Key selection gamepad button," pick the controller button you want to use.  Consult the output of `TestControllers.exe` to find the button name or number.
+
+Refer to the green box labeled "3" in the screenshot above.
+
+
+## Setting the Point selection source
+
+The first three settings in the Selection section ("Key selection source," "Key selection gamepad controller," and "Key selection gamepad button") all control how you select keyboard keys.  If you you also want to use your gamepad controller to select points on the screen, make the same selections for "Point Selection source," "Point selection gamepad controller," and "Point selection gamepad button."
+
+
+# Diagnostics
+
+If you need help identifying the correct controller and button name or are having any other issues, you may find it helpful to use `TestControllers.exe` or the Windows game controller properties to diagnose. 
 
 ## Using TestControllers.exe
 
@@ -50,35 +86,3 @@ When you click on properties, you should see a window similar to this.
 
 Press a button on your controller.  If you see a button light up on screen, then your controller is set up and should work with OptiKey.  You can also note the button number, as you'll want to use this when configuring Optikey.
 
-# Configuring OptiKey
-
-## Navigating to the Management Console
-
-With OptiKey running, open the Management Console by pressing Alt + M or right-clicking on OptiKey and selecting "Management Console." Navigate to the "Pointing & Selecting" tab. Scroll down to the section labeled "Selection."
-
-![alt text](images/MCGamepadSelection.png "Screenshot of OptiKey Management Console showing the Pointing & Selecting Tab scrolled to the Selection section.  The options for Key selection source, Key selection gamepad controller, and Key selection gamepad button are highlighted." )
-
-## Picking the selection source
-
-If your game controller uses XInput (according to the test you did with `TestControllers.exe`), select "Gamepad button (XInput)" for Key selection source.  If your controller uses DirectInput, instead select "Gamepad button (DirectInput)."  
-
-See the red box labeled "1" in the above screenshot.
-
-## Selecting the gamepad controller
-
-For "Key selection gamepad controller," most users can select "All XInput controllers" or "All DirectInput controllers."  This setting will take input from any connected controller.  If you're just using one controller with your computer, the all controllers setting is recommended.  
-
-If you're using multiple controllers with your computer and want only one of them to activate OptiKey, select the specific controller you're using.  Consult the output of `TestControllers.exe` if you need help finding the name of your controller.
-
-Refer to the orange box labeled "2" in the above screenshot.
-
-## Selecting the gamepad button
-
-For "Key selection gamepad button," pick the controller button you want to use.  Consult the output of `TestControllers.exe` to find the button name or number.
-
-Refer to the green box labeled "3" in the screenshot above.
-
-
-## Setting the Point selection source
-
-The first three settings in the Selection section ("Key selection source," "Key selection gamepad controller," and "Key selection gamepad button") all control how you select keyboard keys.  If you you also want to use your gamepad controller to select points on the screen, make the same selections for "Point Selection source," "Point selection gamepad controller," and "Point selection gamepad button."

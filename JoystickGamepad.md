@@ -1,6 +1,6 @@
 This page explains how to use a joystick or gamepad button as the key and/or point selection method in OptiKey.  The joystick or gamepad button can be an actual USB game controller, an assistive gaming device such as the Xbox adaptive controller, or a switch interface device programmed to behave as a joystick or gamepad.
 
-# Why use joystick or gampad input?
+# Why use joystick or gamepad input?
 If you've tried using OptiKey with a physical switch as the key and/or point selection source, then you probably have encountered a problem. If you program your switch to send a keystroke, say `a`, and then you try to type the word `Hello`, what you will actually see in your word processor is `aHaealalao`.  Because the word processor recognizes the `a` keystrokes sent by your switch interface, you end up with `a` interspersed with the characters you actually want.
 
 For many use cases, it works to simply use a different key. Sometimes the insert key is chosen. Often a high number function key, such as F13, will work.

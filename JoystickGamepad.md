@@ -15,6 +15,8 @@ Using a joystick/gamepad button as an input circumvents all of these problems fo
 
 Essentially any USB device that presents itself as a game controller or gaming joystick should work. The Xbox adaptive controller has been tested and works successfully. Switch interfaces that can send joystick/gamepad input will also work. X-keys switch interfaces have been used successfully, but they are tricky to program; see notes on [this page](XKeysJoystickNotes).
 
+If you need help identifying the correct controller and button name or are having any other issues, check out the tools mentioned in [Diagnostics](#Diagnostics) 
+
 ## Navigating to the Management Console
 
 With OptiKey running, open the Management Console by pressing Alt + M or right-clicking on OptiKey and selecting "Management Console." Navigate to the "Pointing & Selecting" tab. Scroll down to the section labeled "Selection."
@@ -48,8 +50,6 @@ The first three settings in the Selection section ("Key selection source," "Key 
 
 
 # Diagnostics
-
-If you need help identifying the correct controller and button name or are having any other issues, you may find it helpful to use `TestControllers.exe` or the Windows game controller properties to diagnose. 
 
 ## Using TestControllers.exe
 

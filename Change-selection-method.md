@@ -1,8 +1,8 @@
 Optikey supports a number of selection methods to select a key or select a point on the screen (when controlling the mouse). If you've been following this guide then we've been using the fixation method from the ['Type your first word'](https://github.com/JuliusSweetland/OptiKey/wiki/User-Guide#type-your-first-word) section, where you dwell over a key for a period of time until the selection is made.
 
-Selections can also be made using a keyboard key or a mouse button. Use this selection method if you want to use accessibility switches & buttons, software which can simulate a key press via your webcam (such as the free [Switch Viacam](http://sviacam.sourceforge.net/)), breath-operated controllers ("sip and puff"), or any device which can simulate a key stroke or mouse click. 
+Selections can also be made using a keyboard key, a mouse button, a joystick or gamepad button. Use this selection method if you want to use accessibility switches & buttons, software which can simulate a key press via your webcam (such as the free [Switch Viacam](http://sviacam.sourceforge.net/)), breath-operated controllers ("sip and puff"), or any device which can simulate a key stroke or mouse click. 
 
-*N.B. I have not tested Optikey with accessibility devices so your mileage may vary, but I would be very happy to hear your feedback and fix any problems that you encounter.*
+See [Using a Joystick or Gamepad as selection source](https://github.com/OptiKey/OptiKey/wiki/Using-a-Joystick-or-Gamepad-as-selection-source) for more information about this method.
 
 You can also combine different methods to, for example, use fixations when selecting keys, but a keyboard key when making point (mouse) selections.
 

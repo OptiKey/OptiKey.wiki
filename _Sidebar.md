@@ -18,7 +18,7 @@
 * [Using eye trackers](https://github.com/Optikey/Optikey/wiki/Using-eye-trackers)
 * [Using webcams](https://github.com/Optikey/Optikey/wiki/Using-webcams)
 * [Change selection method](https://github.com/Optikey/Optikey/wiki/Change-selection-method)
-* [Using a Joystick or Gamepad](https://github.com/OptiKey/OptiKey/wiki/Using-a-Joystick-or-Gamepad-as-selection-source)
+* [Using a joystick or gamepad](https://github.com/OptiKey/OptiKey/wiki/Using-a-Joystick-or-Gamepad-as-selection-source)
 * [Speech](https://github.com/Optikey/Optikey/wiki/Speech)
 * [Voice banking](https://github.com/Optikey/Optikey/wiki/Voice-banking)
 * [Simulate a keyboard](https://github.com/Optikey/Optikey/wiki/Simulate-a-keyboard)

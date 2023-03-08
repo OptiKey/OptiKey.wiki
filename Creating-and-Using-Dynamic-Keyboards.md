@@ -356,15 +356,15 @@ Once keys have been assigned a group, the text and symbols of all keys in this g
 If the default sizing isn't to your liking, you can define separate size groups on keys by specifying the `SharedSizeGroup` attribute explicitly on each key. With this property you can group keys that you want sized together by using the same `SharedSizeGroup` on multiple keys. The value of the `SharedSizeGroup` attribute is any string of your choice, for instance:
 ```
 <DynamicKey SharedSizeGroup="MyNewSizeGroup">
-     <Symbol>BackIcon</Symbol>      
+     <Label>Back</Label>      
      <Action>BackFromKeyboard</Action>
 </DynamicKey>
 ```
 
 You may find that the scaling of text and symbols is still too small, for example if you have a wide key with long text. In this case you can disable the "size group" scaling by setting two other properties (XML attributes): `AutoScaleToOneKeyWidth` and `AutoScaleToOneKeyHeight`. For example:
 ```
-<DynamicKey AutoScaleToOneKeyWidth="false" AutoScaleToOneKeyWidth="false">
-     <Symbol>BackIcon</Symbol>      
+<DynamicKey AutoScaleToOneKeyWidth="false" AutoScaleToOneKeyHeight="false">
+     <Label>Back</Label>      
      <Action>BackFromKeyboard</Action>
 </DynamicKey>
 ```

@@ -371,9 +371,9 @@ You may find that the scaling of text and symbols is still too small, for exampl
 
 ⚠️ Note that if your key is part of a `KeyGroup` in the Dynamic keyboard, then this will override the `AutoScaleToOneKey[Width/Height]` attributes. In this case, you need to turn off the behaviour in **both** the key group *and* the individual keys, for example:
 ```
-<KeyGroup Name="NavKeys" BackgroundColor="#907090" AutoScaleToOneKeyWidth="false" AutoScaleToOneKeyWidth="false"/>    
+<KeyGroup Name="NavKeys" BackgroundColor="#907090" AutoScaleToOneKeyWidth="false" AutoScaleToOneKeyHeight="false"/>    
 <Content>    
-    <DynamicKey AutoScaleToOneKeyWidth="false" AutoScaleToOneKeyWidth="false">
+    <DynamicKey AutoScaleToOneKeyWidth="false" AutoScaleToOneKeyHeight="false">
         <KeyGroup>NavKeys</KeyGroup>
         <Symbol>BackIcon</Symbol>      
         <Action>BackFromKeyboard</Action>

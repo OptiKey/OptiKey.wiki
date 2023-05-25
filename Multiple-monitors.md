@@ -1,3 +1,11 @@
-Optikey is designed to work on single monitor setups only. Attempting to move it between monitors, or across multiple monitors will almost certainly result in incorrect behaviour. This is a common limitation with eye tracking devices and not something I can solve quickly, although I may attempt a solution at some point.
+Optikey works with the following setups:
 
-It is possible to use Optikey on a monitor with a mirrored setup (both monitor and laptop showing the same screen), but when you first set it up you may experience incorrect behaviour in the size and position of Optikey. To work around this, plug in your monitor, change your display settings to mirror the display and then **restart your computer**.
+- A single monitor
+
+- Multiple monitors with a mirrored setup (both monitor and laptop showing the same screen)
+
+- Multiple monitors with an extended desktop **only if Optikey and your eye tracker are set up on your primary monitor**
+
+As Optikey was originally designed with a single monitor in mind, if you find any incorrect behaviour with a multi-monitor setup, please report an issue and describe your monitor setup. We have several users with 2-monitor extended setups working extensively with Optikey, but there may be certain workflows that have been overlooked.
+
+If you change your display settings while Optikey is running, or drag it between monitors, you may experience incorrect behaviour in the size and position of Optikey. To work around this, plug in your monitor, change your display settings to mirror the display and then **restart your computer**.

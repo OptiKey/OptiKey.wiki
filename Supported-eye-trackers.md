@@ -51,9 +51,3 @@ Adding full support for new eye trackers may be possible - if you have an unsupp
 
 ***
 
-
-**Videos:**
-
-* Check out the differences between TheEyeTribe tracker and the Tobii EyeX tracker (the two lowest cost tracker available): ['The Eye Tribe Tracker vs. Tobii EyeX'](https://www.youtube.com/watch?v=rm2XhWzrC4o)
-
-* Demo videos of Optikey + Tobii EyeX: [Video 1](https://www.youtube.com/watch?v=CkWBLHRYx94), [Video 2](https://www.youtube.com/watch?v=L1uYSJNoK-o)

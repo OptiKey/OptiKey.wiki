@@ -76,4 +76,4 @@ The 'Repeat Last' key allows you to repeat the last mouse action taken, which ca
 Here are some alternative mouse control/simulation applications, which you may like to try in combination with Optikey:
 
 1. [Precision Gaze Mouse](https://github.com/PrecisionGazeMouse/PrecisionGazeMouse)
-2. [Gaze Point](https://www.tobiidynavox.com/en-US/software/free-resources/gaze-point-1/?redirect=true) - this should work with any of the Tobii eye trackers which are supported by Optikey ([list of supported eye trackers here](https://github.com/Optikey/Optikey/wiki/Supported-eye-trackers))
+2. [Project IRIS](http://iris.xcessity.at/#about)

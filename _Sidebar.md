@@ -61,7 +61,6 @@
 * [No menu key, no mouse key](https://github.com/Optikey/Optikey/wiki/No-Menu-key,-no-mouse-key)
 * [Multi-key selection issues](https://github.com/Optikey/Optikey/wiki/Multi-key-selection-issues)
 * [OS language has changed](https://github.com/Optikey/Optikey/wiki/OS-language-has-been-changed)
-* [Crash when using Tobii](https://github.com/Optikey/Optikey/wiki/Crash-when-using-Tobii-eye-tracker)
 * [Other issues](https://github.com/Optikey/Optikey/wiki/Other-issues)
 
 **[System requirements](https://github.com/Optikey/Optikey/wiki/System-requirements)**

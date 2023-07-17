@@ -19,7 +19,7 @@ Optikey currently supports the following languages:
 * Korean
 * Persian (Farsi)
 * Polish
-* Portuguese - [Full guide in Portuguese](https://github.com/Optikey/Optikey/raw/gh-pages/Tutorial_tobii_optikey_portuguese.pdf)
+* Portuguese - [Full guide in Portuguese](https://github.com/Optikey/Optikey/raw/gh-pages/Tutorial_optikey_portuguese.pdf)
 * Russian
 * Serbian (Cyrillic)
 * Slovenian

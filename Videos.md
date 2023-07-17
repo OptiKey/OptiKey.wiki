@@ -22,10 +22,4 @@
 
 * [Full tour video](http://youtu.be/zMod7oExCbY) *- N.B. This is a tour of an old version of Optikey*
 
-* [Optikey demo with EyeX - video 1](https://youtu.be/L1uYSJNoK-o) - courtesy of Kamol Chuengsatiansup
-
-* [Optikey demo with EyeX - video 2](https://youtu.be/CkWBLHRYx94) - courtesy of Kamol Chuengsatiansup
-
-* [Optikey demo with EyeX - video 3](https://youtu.be/UTDgZo9hA-g) - courtesy of Handy Chandra
-
 * [Optikey demo with Camera Mouse](https://youtu.be/BqHeZAkjTJs) - courtesy of Kamol Chuengsatiansup

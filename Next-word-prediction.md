@@ -1,6 +1,12 @@
 Optikey supports the Presage engine, a 3rd party application you can install and use for word completion and next word prediction. It is free and excellent. To use Presage with Optikey:
 
-1. Install Presage version **0.9.2 32-bit** (**N.B. If you have installed the 64 bit version of Optikey (v4 onward) then please download and install the 64 bit version of Presage instead**) (specifically "presage-0.9.2~beta20150909-32bit" from [presage-0.9.2~beta20150909-32bit-setup.exe](https://sourceforge.net/projects/presage/files/presage/0.9.2~beta/win32/presage-0.9.2~beta20150909-32bit-setup.exe/download)). **PLEASE DO NOT CHANGE ANY OF THE DEFAULT INSTALLATION OPTIONS - Presage must be installed to the default location and Start menu location**
+1. Install Presage version **0.9.2** 
+
+For Optikey v3 and below, you need the 32-bit version, specifically [presage-0.9.2~beta20150909-32bit-setup.exe](https://sourceforge.net/projects/presage/files/presage/0.9.2~beta/win32/presage-0.9.2~beta20150909-32bit-setup.exe/download)
+
+For Optikey v4 and above, you need the 64-bit version , specifically [presage-0.9.2~beta20150909-64bit-setup.exe](https://sourceforge.net/projects/presage/files/presage/0.9.2~beta/win64/presage-0.9.2~beta20150909-64bit-setup.exe/download)
+
+**PLEASE DO NOT CHANGE ANY OF THE DEFAULT INSTALLATION OPTIONS - Presage must be installed to the default location and Start menu location**
 
 2. Ensure Presage is running (by default it runs automatically and can be seen in the taskbar in the bottom right as "Presage WCF Service"). If Presage is not running then start it manually; on my machine you would run _C:\Program Files (x86)\presage\bin\presage_wcf_service_system_tray.exe_).
 

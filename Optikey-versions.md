@@ -1,4 +1,4 @@
-# Different versions of Optikey
+## Different versions of Optikey
 
 The latest versions of the Optikey suite of apps are compiled for 64-bit computers. Due to factors beyond our control we have also had to drop support for some eye trackers.
 

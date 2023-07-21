@@ -18,6 +18,9 @@ If you want to have multiple instances running simultaneously, you need to enabl
 
 ## Shortcuts 
 
-You may find it helpful to set up shortcuts to specific keyboards using command line arguments. To do this, open the Program Files folder (`C:\Program Files\Optikey Pro (x86)\` or `C:\Program Files\Optikey Pro\`). Right click on OptikeyPro.exe and "Create Shortcut". It will initially place the shortcut on your desktop but you can move it later if you prefer. Find the shortcut, right click, edit Properties and add the full path to the file as a command line argument.
+You may find it helpful to set up shortcuts to specific keyboards using command line arguments. To do this, open the Program Files folder (`C:\Program Files\Optikey Pro (x86)\` or `C:\Program Files\Optikey Pro\`). Right click on OptikeyPro.exe and "Create Shortcut". It will initially place the shortcut on your desktop but you can move it later if you prefer. Find the shortcut, right click, edit Properties and modify the "Target" to include the full path to the file as a command line argument.
 
+![screenshot showing shortcut properties](https://github.com/OptiKey/OptiKey/assets/12151404/f52e4b74-f9bd-4ed5-b3ae-4ec9d043ee5f)
+
+Now rename your shortcut to something meaningful!
 

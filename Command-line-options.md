@@ -2,15 +2,19 @@ If you launch Optikey Pro (v3.2.4 onwards) from the command line, you can pass i
 
 For example, you can type one of these at Windows Command Line:
 
+## Open a folder
+
 `./OptikeyPro.exe "C:\Users\Kirsty\Documents\OptikeyKeyboards"`
 
 This will open Optikey showing you a list of XML files found in the `OptikeyKeyboards` directory
+
+## Open a file
 
 `./OptikeyPro.exe "C:\Users\Kirsty\Documents\OptikeyKeyboards\my_keyboard.xml"`
 
 This will directly open the `my_keyboard.xml` file in Optikey. 
 
-Note that I've used double quotes around the file paths. This is good practise as it works even when file paths contain a space. If your file paths don't contain spaces then the quotes are optional.
+Note that I've used double quotes around the file paths in both exampls. This is good practise as it works even when file paths contain a space. If your file paths don't contain spaces then the quotes are optional.
 
 ## Multiple instances
 

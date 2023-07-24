@@ -14,7 +14,7 @@ This will open Optikey showing you a list of XML files found in the `OptikeyKeyb
 
 This will directly open the `my_keyboard.xml` file in Optikey. 
 
-Note that I've used double quotes around the file paths in both exampls. This is good practise as it works even when file paths contain a space. If your file paths don't contain spaces then the quotes are optional.
+Note that I've used double quotes around the file paths in both examples. This is good practise as it works even when file paths contain a space. If your file paths don't contain spaces then the quotes are optional.
 
 ## Multiple instances
 

@@ -1,6 +1,6 @@
 **[HOME](https://github.com/Optikey/Optikey/wiki)**
 
-**[DOWNLOAD ⇩](https://github.com/OptiKey/OptiKey/wiki/OptiKey-is-now-4-separate-applications!)**
+**[DOWNLOAD ⇩](http://optikey.org/applications)**
 
 **[GET STARTED](https://github.com/Optikey/Optikey/wiki/Get-Started)**
 

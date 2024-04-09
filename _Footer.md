@@ -13,8 +13,6 @@ Korean dictionary "Frequency of modern Korean usage" in 2005, by "National Insti
 
 Translation functionality [powered by Yandex.Translate](http://translate.yandex.com)
 
-[![Build status](https://dev.azure.com/optikey/optikey/_apis/build/status/Optikey.Optikey)](https://dev.azure.com/optikey/optikey/_build/latest?definitionId=-1)
-
 ***
 
 **Want to play Minecraft using only your eyes?!** Check out the brilliant fork of Optikey: [EyeMine](https://www.specialeffect.org.uk/eyemine)

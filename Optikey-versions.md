@@ -20,11 +20,9 @@ Contact us at [help@optikey.org](mailto:help@optikey.org) for more information.
 
 ## Download links
 ### Optikey V4
-TODO: fix links when we have installers
 [Optikey Pro](https://github.com/OptiKey/OptiKey/releases/download/v4.1.1/OptiKeyPro.exe) | [Optikey Mouse](https://github.com/OptiKey/OptiKey/releases/download/v4.1.1/OptiKeyMouse.exe) | [Optikey Chat](https://github.com/OptiKey/OptiKey/releases/download/v4.1.1/OptiKeyChat.exe) | [Optikey Symbol](https://github.com/OptiKey/OptiKey/releases/download/v4.1.1/OptiKeySymbol.exe)
 
 ### Optikey Classic (V3)
-TODO: fix links when we have installers
 [Optikey Pro Classic](https://github.com/OptiKey/OptiKey/releases/download/v3.2.5/OptiKeyPro.exe) | [Optikey Mouse Classic](https://github.com/OptiKey/OptiKey/releases/download/v3.2.5/OptiKeyMouse.exe) | [Optikey Chat Classic](https://github.com/OptiKey/OptiKey/releases/download/v3.2.5/OptiKeyChat.exe) | [Optikey Symbol Classic](https://github.com/OptiKey/OptiKey/releases/download/v3.2.5/OptiKeySymbol.exe)
 
 
